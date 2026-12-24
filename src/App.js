@@ -67,7 +67,6 @@ import GoverningCouncil from "./pages/articles/GoverningCouncil";
 
 import AboutAssociation from "./pages/articles/About-Association";
 import MissionAndVision from "./pages/articles/MissionAndVision";
-import VCMessage from "./pages/articles/VCMessage";
 import RegistrarMessage from "./pages/articles/RegistrarMessage";
 import PresidentMessage from "./pages/articles/PresidentMessage";
 import ChancellorMessage from "./pages/articles/ChancellorMessage";
@@ -112,7 +111,6 @@ function App() {
 
                 <Route path="/overview" element={<AboutAssociation />} />
                 <Route path="/vision" element={<MissionAndVision />} />
-                <Route path="/vcmsg" element={<VCMessage />} />
                 <Route path="/registrarmsg" element={<RegistrarMessage />} />
                 <Route path="/presmsg" element={<PresidentMessage />} />
                 <Route path="/cmsg" element={<ChancellorMessage />} />

@@ -16,7 +16,7 @@ const Topbar = () => {
   const navContentRef = useRef(null);
 
   const isAboutActive = () => {
-    const aboutRoutes = ['/overview', '/vision', '/vcmsg', '/council', '/presmsg', '/cmsg', '/registrarmsg', '/developers'];
+    const aboutRoutes = ['/overview', '/vision', '/council', '/presmsg', '/cmsg', '/registrarmsg', '/developers'];
     return aboutRoutes.some(route => location.pathname.startsWith(route));
   };
 
@@ -114,7 +114,6 @@ const Topbar = () => {
                   <li><NavLink to='/vision' className={({ isActive }) => isActive ? 'active' : ''}>Vision and Mission</NavLink></li>
                   <li><NavLink to='/presmsg' className={({ isActive }) => isActive ? 'active' : ''}>President's Message</NavLink></li>
                   <li><NavLink to='/cmsg' className={({ isActive }) => isActive ? 'active' : ''}>Chancellor's Message</NavLink></li>
-                  <li><NavLink to='/vcmsg' className={({ isActive }) => isActive ? 'active' : ''}>Vice Chancellor's Message</NavLink></li>
                   <li><NavLink to='/registrarmsg' className={({ isActive }) => isActive ? 'active' : ''}>Registrar's Message</NavLink></li>
                   <li><NavLink to='/council' className={({ isActive }) => isActive ? 'active' : ''}>Governing Council</NavLink></li>
                   <li><NavLink to='/developers' className={({ isActive }) => isActive ? 'active' : ''}>Developers</NavLink></li>
