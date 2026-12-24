@@ -66,24 +66,6 @@ const Home = () => {
             </section>
 
 
-            <section className='hero2'>
-                <div className='vc-image'>
-                    <img src="./assets/vc-gcu.jpg" alt="GCU Vice Chancellor" className='vc-img'/>
-                </div>
-                <div className='vc-text'>
-                    <h2 className='vc-heading'>Message from the Vice Chancellor</h2>
-                    <br />
-                    <p>Girijananda Chowdhury University (GCU) stands as a testament to the vision and dedication of the Shrimanta Shankar 
-                        <br />
-                        Academy Society. Established in October 2022, GCU marks <a className='vc-msg' href="/vcmsg">. . . [Read more]</a></p>
-                    <p className='vc-name'>Prof. Kandarpa Das
-                        <br />
-                        Vice Chancellor of Girijananda Chowdhury University
-                    </p>
-                </div>
-            </section>
-
-
             <section className='hero6'>
                 <div className='reg-text'>
                     <h2 className='vc-heading'>Message from the Registrar</h2>
